@@ -14,7 +14,7 @@
 ### 📊 Projetos em Destaque
 * **[Análise Econômica (IPCA vs. Selic)](https://github.com/Biicioo/Analise-economica-ipca-selic):** Coleta de dados oficiais (IBGE e Banco Central), tratamento em planilhas e dashboard interativo no Looker Studio.
 * **[Dashboard de E-commerce (Olist)](https://github.com/Biicioo/Analise-Estatistica-Ecommerce):** Análise de vendas, logística e comportamento de clientes em grande base de e-commerce.
-* **[Análise de Criminalidade em Londres](https://github.com):** Consulta em nuvem com BigQuery, processamento em Python e painel gerencial no Power BI. *(Atualizar link após publicar)*
+* **[Análise de Criminalidade em Londres](https://github.com/Biicioo/Analise-Criminalidade-Londres):** Consulta em nuvem com BigQuery, processamento em Python e painel gerencial no Power BI. *(Atualizar link após publicar)*
 
 ---
 

@@ -1,20 +1,27 @@
-Olá! Eu sou o Fabrício Dourado 👋
+# Olá! Eu sou o Fabrício Dourado 👋
 
-Analista de Dados com foco em transformar dados brutos em insights claros para tomada de decisão. Recém-formado na profissão Analista de Dados pela EBAC, com experiência prática em projetos completos de ponta a ponta (coleta, limpeza, análise exploratória, modelagem e visualização).
+**Analista de Dados** com foco em transformar dados brutos em insights claros para tomada de decisão. Recém-formado na profissão Analista de Dados pela **EBAC**, com experiência prática em projetos completos de ponta a ponta (coleta, limpeza, análise exploratória, modelagem e visualização).
 
-🛠️ Ferramentas e Tecnologias
+---
 
-• Linguagens & Análise: Python (Pandas, NumPy), SQL (BigQuery)
-• Visualização de Dados (BI): Power BI, Looker Studio, Excel / Google Sheets
-• Versionamento & Ambiente: Git, GitHub, VS Code, Google Colab
+### 🛠️ Ferramentas e Tecnologias
 
-📊 Projetos em Destaque
+* **Linguagens & Análise:** Python (Pandas, NumPy), SQL (BigQuery)
+* **Visualização de Dados (BI):** Power BI, Looker Studio, Excel / Google Sheets
+* **Versionamento & Ambiente:** Git, GitHub, VS Code, Google Colab
 
-• Análise Econômica (IPCA vs. Selic): Coleta de dados oficiais (IBGE e Banco Central), tratamento em planilhas e dashboard interativo no Looker Studio.
-• Dashboard de E-commerce (Olist): Análise de vendas, logística e comportamento de clientes em grande base de e-commerce.
-• Análise de Criminalidade em Londres: Consulta em nuvem com BigQuery, processamento em Python e painel gerencial no Power BI.
+---
 
-📫 Vamos conversar?
+### 📊 Projetos em Destaque
 
-• LinkedIn: linkedin.com/in/fabrício-dourado
-• E-mail: douradofabriciofd@gmail.com
+* **[Análise Econômica (IPCA vs. Selic)](https://github.com):** Coleta de dados oficiais (IBGE e Banco Central), tratamento em planilhas e dashboard interativo no Looker Studio.
+* **[Dashboard de E-commerce (Olist)](https://github.com):** Análise de vendas, logística e comportamento de clientes em grande base de e-commerce.
+* **[Análise de Criminalidade em Londres](https://github.com):** Consulta em nuvem com BigQuery, processamento em Python e painel gerencial no Power BI.
+
+---
+
+### 📫 Vamos conversar?
+
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **E-mail:** douradofabriciofd@gmail.com
+*

@@ -22,6 +22,5 @@
 
 ### 📫 Vamos conversar?
 
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/fabr%C3%ADcio-dourado-9861b0459/)
 * **E-mail:** douradofabriciofd@gmail.com
-*

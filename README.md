@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá! Eu sou o Fabrício Dourado 👋
 
-<!--
-**Biicioo/Biicioo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Dados** com foco em transformar dados brutos em insights claros para tomada de decisão. Recém-formado na profissão Analista de Dados pela **EBAC**, com experiência prática em projetos completos de ponta a ponta (coleta, limpeza, análise exploratória, modelagem e visualização).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Ferramentas e Tecnologias
+* **Linguagens & Análise:** Python (Pandas, NumPy), SQL (BigQuery)
+* **Visualização de Dados (BI):** Power BI, Looker Studio, Excel / Google Sheets
+* **Versionamento & Ambiente:** Git, GitHub, VS Code, Google Colab
+
+---
+
+### 📊 Projetos em Destaque
+* **[Análise Econômica (IPCA vs. Selic)](https://github.com):** Coleta de dados oficiais (IBGE e Banco Central), tratamento em planilhas e dashboard interativo no Looker Studio.
+* **[Dashboard de E-commerce (Olist)](https://github.com):** Análise de vendas, logística e comportamento de clientes em grande base de e-commerce.
+* **[Análise de Criminalidade em Londres](https://github.com):** Consulta em nuvem com BigQuery, processamento em Python e painel gerencial no Power BI. *(Atualizar link após publicar)*
+
+---
+
+### 📫 Vamos conversar?
+* **LinkedIn:** https://www.linkedin.com/in/fabr%C3%ADcio-dourado-9861b0459/
+* **E-mail:** douradofabriciofd@gmail.com
+*

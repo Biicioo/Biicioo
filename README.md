@@ -16,5 +16,5 @@ Analista de Dados com foco em transformar dados brutos em insights claros para t
 
 📫 Vamos conversar?
 
-• LinkedIn: [Cole aqui o link do seu LinkedIn]
+• LinkedIn: linkedin.com/in/fabricio-dourado
 • E-mail: douradofabriciofd@gmail.com

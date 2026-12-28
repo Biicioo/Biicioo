@@ -20,5 +20,5 @@
 
 ---
 
-* **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/fabr%C3%ADcio-dourado-9861b0459/)
+* **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/fabr%C3%ADcio-dourado/)
 * **E-mail:** douradofabriciofd@gmail.com
